@@ -23,3 +23,8 @@ Also, upon adding a bag pocket (may be from not using the main branch), sprite a
 Implementation not started yet. \
 Here is the [PokéCommunity post](https://www.pokecommunity.com/threads/dexnav-with-detector-mode.440571/)\
 Here is Ghoulslash's [GitHub Decomp](https://github.com/ghoulslash/pokeemerald)
+
+### New Running Script
+
+Implementation not started yet.\
+Running itself is a flag, the scripting is in poryscript which I need to learn more of first.
