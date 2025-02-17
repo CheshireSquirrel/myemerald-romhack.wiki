@@ -10,7 +10,8 @@ This project as a whole is based on [Pokeemerald-expansion](https://github.com/r
 Credits: \
 @AsparagusEduardo, @LOuroboros\
 [BetterBag by Asparagus Eduardo](https://github.com/AsparagusEduardo/pokeemerald/tree/BetterBag),
-[LOuroboros' Implementation](https://github.com/LOuroboros/pokeemerald/commit/54d683ea596a7dd8daa59a1ebb213b4cdfba9580)
+[LOuroboros' Implementation](https://github.com/LOuroboros/pokeemerald/commit/54d683ea596a7dd8daa59a1ebb213b4cdfba9580)\
+Here is the [PokéCommunity Post](https://www.pokecommunity.com/threads/more-bag-pockets.424360/)
 
 Bugs:\
 Too large for all 3 pockets to compile, however MEDICINE_ONLY works.\
