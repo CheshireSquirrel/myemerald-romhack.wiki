@@ -5,7 +5,7 @@ This project as a whole is based on [Pokeemerald-expansion](https://github.com/r
 
 ## Features
 
-[More Pockets](https://github.com/CheshireSquirrel/myemerald-romhack/tree/ExpandedBag)
+# [More Pockets](https://github.com/CheshireSquirrel/myemerald-romhack/tree/ExpandedBag)
 
 Credits: \
 @AsparagusEduardo, @LOuroboros\
