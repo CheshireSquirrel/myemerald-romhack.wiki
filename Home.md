@@ -14,3 +14,5 @@ Credits:
 
 Bugs:
 Too large for all 3 pockets to compile, however MEDICINE_ONLY works.
+Loading the game with a different setting (eg. to MEDICINE_ONLY from FALSE) creates bugged duplicate items like potions that can be used but do not decrease. Items are also destroyed upon disabling a certain bag. 
+Also, upon adding a bag pocket (may be from not using the main branch), sprite appears within the border in the bottom left [assuming is (0,0)]
