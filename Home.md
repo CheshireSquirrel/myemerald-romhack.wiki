@@ -17,3 +17,9 @@ Bugs:\
 Too large for all 3 pockets to compile, however MEDICINE_ONLY works.\
 Loading the game with an added pocket (eg. to MEDICINE_ONLY from FALSE) creates bugged items that should be in other pockets, like potions, that can be used but do not decrease. Items are also destroyed upon disabling bag. \
 Also, upon adding a bag pocket (may be from not using the main branch), sprite appears within the border in the bottom left [assuming is (0,0)]
+
+### Dexnav
+
+Implementation not started yet. \
+Here is the [PokéCommunity post](https://www.pokecommunity.com/threads/dexnav-with-detector-mode.440571/)\
+Here is Ghoulslash's [GitHub Decomp](https://github.com/ghoulslash/pokeemerald)
